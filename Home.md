@@ -23,4 +23,4 @@ npm run start
 ```
 
 ## Wat gebruikt dit project?
-Om JS modules in het project te kunnen gebruiken en de *hot reload* functionaliteit gebruik ik Webpack in dit project.
+Om JS modules in het project te kunnen gebruiken en de *hot reload* functionaliteit gebruikt dit project Webpack.
