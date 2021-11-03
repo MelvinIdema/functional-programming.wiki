@@ -12,9 +12,13 @@ Dit project is bedoeld voor het vak Functional Programming gegeven in de Tech Tr
 
 # 📄 Inhoudsopgave
 1. [😵‍💫 Wat is dit eigenlijk voor project?](#😵‍💫-wat-is-dit-eigenlijk-voor-project)
-3. [🍺 Een willekeurig biertje](#🍺-een-willekeurig-biertje)
+2. [🍺 Een willekeurig biertje](#🍺-een-willekeurig-biertje)
+3. [🛠 Transformeren van de data](#🍺-een-willekeurig-biertje)
 
 # 🍺 Een willekeurig biertje
-De data dat dit project gebruikt is afkomstig van een externe API, punkapi.com om precies te zijn. Punkapi heeft een enorme lijst aan speciaal biertjes en kan deze op vele manieren aan je geven. Ik raad je aan om de [documentatie](https://punkapi.com/documentation/v2) te bekijken voor meer informatie over deze API.
+De data in dit project is afkomstig van een externe API, punkapi.com om precies te zijn. Punkapi heeft een enorme lijst aan speciaal biertjes en kan deze op vele manieren aan je geven. Ik raad je aan om de [documentatie](https://punkapi.com/documentation/v2) te bekijken voor meer informatie over deze API.
 
-Meer informatie over deze API vind je terug onder het kopje 📞 API.
+Meer informatie over deze API vind je terug onder het kopje [📞 API](📞-API)
+
+# 🛠 Transformeren van de data
+Het uiteindelijke doel van dit vak is om je data te kunnen transformeren aan de hand van het Functional Programming paradigma. Daarom gebruikt dit project niet de ruwe data van de API, maar transformeert een aantal eigenschappen van het biertje. Hier lees je meer over op de Data Transformatie pagina. 
