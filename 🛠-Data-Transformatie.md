@@ -100,4 +100,5 @@ export default date => typeof date === "string" ? date.match(/\b(16|17|18|19|20)
 Dit zou dus niet gelden als een valide functie als je de regels van het Functional Programming paradigma precies gaat volgen. En eigenlijk werd dit nog duidelijker bij het manipuleren van de DOM. Want manipulaties zijn ook verboden. Waar een eventListener ook onder valt.
 
 En zo komen we uit bij de 
-##
+# Conclusie
+De Functional Programming principles en het paradigma zijn ontzettend mooi en een verfrissende verandering van het decennia-oude Object Oriented Programming. Met de komst van lambda naar Javascript is het aantrekkelijker dan ooit om je te wagen aan Functional Programming en het succes van de React library laat wel zien wat voor prachtige code je kunt schrijven ermee. Maar uiteindelijk ontkom je er niet aan en moet je als developer niet bang zijn om inpure functies te schrijven. Zo ook in dit project.
