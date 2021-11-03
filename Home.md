@@ -21,4 +21,4 @@ De data in dit project is afkomstig van een externe API, punkapi.com om precies 
 Meer informatie over deze API vind je terug onder het kopje [📞 API](📞-API)
 
 # 🛠 Transformeren van de data
-Het uiteindelijke doel van dit vak is om je data te kunnen transformeren aan de hand van het Functional Programming paradigma. Daarom gebruikt dit project niet de ruwe data van de API, maar transformeert een aantal eigenschappen van het biertje. Hier lees je meer over op de Data Transformatie pagina. 
+Het uiteindelijke doel van dit vak is om je data te kunnen transformeren aan de hand van het Functional Programming paradigma. Daarom gebruikt dit project niet de ruwe data van de API, maar transformeert een aantal eigenschappen van het biertje. Hier lees je meer over op de [🛠 Data Transformatie](🛠-Data-Transformatie) pagina. 
