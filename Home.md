@@ -1,10 +1,19 @@
-![](https://github.com/MelvinIdema/functional-programming/raw/main/logbook/fp-logo.png)
+| |
+| :-: |
+| ![](https://github.com/MelvinIdema/functional-programming/raw/main/logbook/fp-logo.png) |
+| Of eigenlijk: Reasonable Functional Programming |
+
+Want wat ik ontdekt heb met dit project: Echt puur functional programmeren is onmogelijk in Javascript. Maar eerst:
+
+# Wat is dit eigenlijk voor project?
+Dit project is bedoeld voor het vak Functional Programming gegeven in de Tech Track van Information Design. Hierin leren wij aan de hand van het Functional Programming Paradigma een dataset op te schonen. Ik heb ervoor gekozen om een webapplicatie te bouwen die een willekeurig biertje van een publieke API ophaalt, de data transformeert en vervolgens visualiseert in een leuke GUI.
+
+![](https://github.com/MelvinIdema/functional-programming/raw/main/logbook/geefrandombiertje.png)
+
 1. [Wat is dit voor een project?](#wat-is-dit-voor-een-project)
 2. [Hoe gebruik ik dit project?](#hoe-gebruik-ik-dit-project)
 3. [Wat gebruikt dit project?](#wat-gebruikt-dit-project)
 
-## Wat is dit voor een project?
-Functional Programming is een vak gegeven in de Tech Track van Information Design. Hierin leren wij aan de hand van het Functional Programming Paradigma een dataset op te schonen. Ik heb ervoor gekozen om een webapplicatie te bouwen die de data ophaalt, opschoont en vervolgens weergeeft.
 
 ## Hoe gebruik ik dit project?
 Clone de repository naar je eigen apparaat
