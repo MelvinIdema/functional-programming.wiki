@@ -14,6 +14,8 @@ Dit project is bedoeld voor het vak Functional Programming gegeven in de Tech Tr
 1. [😵‍💫 Wat is dit eigenlijk voor project?](#😵‍💫-wat-is-dit-eigenlijk-voor-project)
 2. [🍺 Een willekeurig biertje](#🍺-een-willekeurig-biertje)
 3. [🛠 Transformeren van de data](#🍺-een-willekeurig-biertje)
+4. [✅ Peer Reviews](#✅-Peer-Reviews)
+5. [📃 Logboek](#📃-Logboek)
 
 # 🍺 Een willekeurig biertje
 De data in dit project is afkomstig van een externe API, punkapi.com om precies te zijn. Punkapi heeft een enorme lijst aan speciaal biertjes en kan deze op vele manieren aan je geven. Ik raad je aan om de [documentatie](https://punkapi.com/documentation/v2) te bekijken voor meer informatie over deze API.
@@ -25,3 +27,6 @@ Het uiteindelijke doel van dit vak is om je data te kunnen transformeren aan de 
 
 # ✅ Peer Reviews
 Op dag 8 heb ik van Tom van den Zandbergen feedback ontvangen op het project. In de vorm van issues. Wat de feedback was en wat ik ermee gedaan heb kun je lezen onder het kopje [✅ Peer Reviews](✅-Peer-Reviews)
+
+# 📃 Logboek
+Last but not least: Het logboek, waarin ik per dag het proces beschreven hebt. Wil je echt diep duiken in het proces, dan is een kijkje [in dit logboek](📃-Logboek) het zeker waard! 
