@@ -3,33 +3,18 @@
 | ![](https://github.com/MelvinIdema/functional-programming/raw/main/logbook/fp-logo.png) |
 | Of eigenlijk: Reasonable Functional Programming |
 
-Want wat ik ontdekt heb met dit project: Echt puur functional programmeren is onmogelijk in Javascript. Maar eerst:
+Want wat ik ontdekt heb met dit project: Functional programmeren is echt fantastisch alleen is pure FP onmogelijk in Javascript. Maar eerst:
 
-# Wat is dit eigenlijk voor project?
+# 😵‍💫 Wat is dit eigenlijk voor project?
 Dit project is bedoeld voor het vak Functional Programming gegeven in de Tech Track van Information Design. Hierin leren wij aan de hand van het Functional Programming Paradigma een dataset op te schonen. Ik heb ervoor gekozen om een webapplicatie te bouwen die een willekeurig biertje van een publieke API ophaalt, de data transformeert en vervolgens visualiseert in een leuke GUI.
 
 ![](https://github.com/MelvinIdema/functional-programming/raw/main/logbook/geefrandombiertje.png)
 
-1. [Wat is dit voor een project?](#wat-is-dit-voor-een-project)
-2. [Hoe gebruik ik dit project?](#hoe-gebruik-ik-dit-project)
-3. [Wat gebruikt dit project?](#wat-gebruikt-dit-project)
+# 📄 Inhoudsopgave
+1. [😵‍💫 Wat is dit eigenlijk voor project?](#😵‍💫-wat-is-dit-eigenlijk-voor-project)
+3. [🍺 Een willekeurig biertje](#🍺-een-willekeurig-biertje)
 
+# 🍺 Een willekeurig biertje
+De data dat dit project gebruikt is afkomstig van een externe API, punkapi.com om precies te zijn. Punkapi heeft een enorme lijst aan speciaal biertjes en kan deze op vele manieren aan je geven. Ik raad je aan om de [documentatie](https://punkapi.com/documentation/v2) te bekijken voor meer informatie over deze API.
 
-## Hoe gebruik ik dit project?
-Clone de repository naar je eigen apparaat
-```
-git clone https://github.com/MelvinIdema/functional-programming.git
-```
-
-Zorg dat je *npm* op je apparaat hebt, navigeer naar de map en run:
-```
-npm install
-```
-
-Vervolgens start je de server:
-```
-npm run start
-```
-
-## Wat gebruikt dit project?
-Om JS modules in het project te kunnen gebruiken en de *hot reload* functionaliteit gebruikt dit project Webpack.
+Meer informatie over deze API vind je terug onder het kopje 📞 API.
