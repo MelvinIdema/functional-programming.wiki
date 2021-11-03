@@ -22,3 +22,6 @@ Meer informatie over deze API vind je terug onder het kopje [📞 API](📞-API)
 
 # 🛠 Transformeren van de data
 Het uiteindelijke doel van dit vak is om je data te kunnen transformeren aan de hand van het Functional Programming paradigma. Daarom gebruikt dit project niet de ruwe data van de API, maar transformeert een aantal eigenschappen van het biertje. Hier lees je meer over op de [🛠 Data Transformatie](🛠-Data-Transformatie) pagina. 
+
+# ✅ Peer Reviews
+Op dag 8 heb ik van Tom van den Zandbergen feedback ontvangen op het project. In de vorm van issues. Wat de feedback was en wat ik ermee gedaan heb kun je lezen onder het kopje [✅ Peer Reviews](✅-Peer-Reviews)
